@@ -2,9 +2,9 @@
 // GERADO AUTOMATICAMENTE VIA GITHUB ACTIONS — NÃO EDITE DIRETAMENTE
 export const MARKET_DATA = {
   apostas: 'R$ 130bi',
-  selic: '10,50% a.a.',
-  usd: '5,54',
+  selic: '13,75% a.a.',
+  usd: '5,55',
   iof: '2,38%',
   ipca: '4,63%',
-  lastUpdated: '2026-11-29',
+  lastUpdated: '2026-11-30',
 }
