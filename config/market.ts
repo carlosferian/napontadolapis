@@ -3,8 +3,8 @@
 export const MARKET_DATA = {
   apostas: 'R$ 130bi',
   selic: '13,75% a.a.',
-  usd: '5,77',
+  usd: '5,79',
   iof: '2,38%',
   ipca: '4,82%',
-  lastUpdated: '2026-12-15',
+  lastUpdated: '2026-12-16',
 }
