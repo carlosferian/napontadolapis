@@ -6,5 +6,5 @@ export const MARKET_DATA = {
   usd: '5,68',
   iof: '2,38%',
   ipca: '4,82%',
-  lastUpdated: '2026-12-20',
+  lastUpdated: '2026-12-21',
 }
